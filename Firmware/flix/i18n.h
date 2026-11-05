@@ -490,35 +490,40 @@
 	#undef MOTD_BANNER
 
 	#ifdef FLIX_LANG_EN
-		// ---- 英文版：给海外用户看，品牌名用 Wela Hylocereus（微辣火龙果直译）----
-		#define TXT_BOOT_START   "Wela Hylocereus 2.0 (Flix edition) booting...\n"
-		#define TXT_BOOT_VERSION "Firmware version: v1.1 (YaoKun organized edition, Wela Hylocereus 2.0)\n"
-		#define TXT_IDENTITY     "Wela | Hylocereus | 2025 Spark Program Award ESP32 mini drone | Flix"
+		// ---- 英文版：给海外用户看 ----
+		// 品牌名按作者本人的定义用 MildlySpicyDragon（"a slightly spicy dragon fruit"，
+		// 是作者的用户名，不是真实水果名）——不要意译成 Hylocereus。
+		#define TXT_BOOT_START   "MildlySpicyDragon 2.0 (based on Flix YaoKun edition) booting...\n"
+		#define TXT_BOOT_VERSION "Firmware version: v1.1 (YaoKun organized edition, MildlySpicyDragon 2.0)\n"
+		#define TXT_IDENTITY     "MildlySpicyDragon | 微辣火龙果 | 2025 Spark Program Award ESP32 mini drone | Flix"
 		#define MOTD_BANNER \
 			"\n" \
 			"==============================================================\n" \
-			"  Wela Hylocereus 2.0 (Flix edition)   ESP32 Mini Drone\n" \
-			"  2025 Spark Program award project · Board: ESP32 DevKit V1\n" \
+			"  MildlySpicyDragon 2.0 (based on Flix YaoKun edition)\n" \
+			"  2025 Spark Program Award project · ESP32 mini drone · ESP32 DevKit V1\n" \
 			"  Open hardware: https://oshwhub.com/malagis/esp32-mini-plane\n" \
+			"  Bilibili: https://space.bilibili.com/544479100\n" \
 			"--------------------------------------------------------------\n" \
 			"  Firmware: https://github.com/YaoKunS/flix\n" \
 			"--------------------------------------------------------------\n" \
 			"  Kernel (C) Oleg Kalachev   https://github.com/okalachev/flix\n" \
-			"  Hardware design: Wela Hylocereus (malagis) on OSHWHub\n" \
+			"  Hardware design: MildlySpicyDragon (malagis) on OSHWHub\n" \
 			"  Firmware adapted by YaoKunSmart (organized / Chinese UI / board port)\n" \
 			"==============================================================\n" \
 			"\n"
 	#else
 		// ---- 中文版（默认）----
-		#define TXT_BOOT_START   "微辣火龙果 2.0 飞控（Flix 整理版）启动中…\n"
+		// 横幅文案由作者 2026-11-06 逐行给定，不要自行改写措辞或增删行。
+		#define TXT_BOOT_START   "微辣火龙果 2.0 飞控（基于 Flix 耀坤版）启动中…\n"
 		#define TXT_BOOT_VERSION "固件版本：v1.1（耀坤整理版 · 微辣火龙果 2.0）\n"
-		#define TXT_IDENTITY     "Wela | 微辣火龙果 | 2025星火计划获奖项目 ESP32迷你无人机 | Flix"
+		#define TXT_IDENTITY     "MildlySpicyDragon | 微辣火龙果 | 2025星火计划获奖项目 ESP32迷你无人机 | Flix"
 		#define MOTD_BANNER \
 			"\n" \
 			"==============================================================\n" \
-			"  微辣火龙果 2.0 飞控（Flix 整理版）  Wela Hylocereus FC\n" \
-			"  2025 星火计划获奖项目 · ESP32 迷你无人机 · 板：ESP32 DevKit V1\n" \
-			"  硬件开源：https://oshwhub.com/malagis/esp32-mini-plane\n" \
+			"  微辣火龙果 2.0 飞控（基于Flix耀坤版） MildlySpicyDragon\n" \
+			"  2025 星火计划获奖项目 · ESP32 迷你无人机 · ESP32 DevKit V1\n" \
+			"  立创硬件开源：https://oshwhub.com/malagis/esp32-mini-plane\n" \
+			"  B站微辣火龙果：https://space.bilibili.com/544479100\n" \
 			"--------------------------------------------------------------\n" \
 			"  固件开源：https://github.com/YaoKunS/flix\n" \
 			"--------------------------------------------------------------\n" \
