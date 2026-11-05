@@ -9,6 +9,10 @@
 //   MOT_FR（右前）GPIO6    MOT_FL（左前）GPIO16
 //   PWM 频率 20 kHz：耀坤电调（1S 有刷 MOS 驱动）在此频率下噪声小、线性好。
 //   上游默认 78 kHz 是为无刷+专用电调准备的，用在耀坤板子上会"叫"且推力曲线异常。
+//   （S3 板上 pwmFrequency 最终会被 config.h 改成 38000，见那里注释）
+//
+// 【引脚现在由 board.h 提供】上面列的是耀坤 S3 板的实际值，作为记录保留；
+//   真正生效的是 board.h 里 PIN_MOTOR_* 宏。换板型只改 board.h，本文件不动。
 //
 // 【注意 pwmMax = -1 的语义】上游用"占空比模式"（duty 0~100%），不是 PWM 脉宽
 //   模式。耀坤电调按占空比调速，保持 -1 即可；若换成需要 1000~2000us 的标准
@@ -16,11 +20,12 @@
 
 #include "util.h"
 #include "i18n.h"
+#include "board.h"   // 板型引脚表：PIN_MOTOR_*
 
 float motors[4]; // 归一化推力，范围 [0..1]
 
-// 【耀坤设置】引脚按 PCB 实测填写；顺序与下面的 MOT_* 常量一一对应
-int motorPins[4] = {15, 5, 6, 16}; // 依次为 MOT_RL / MOT_RR / MOT_FR / MOT_FL
+// 【耀坤设置】引脚取自 board.h（S3 板 = 15/5/6/16）；顺序与下面的 MOT_* 常量一一对应
+int motorPins[4] = {PIN_MOTOR_RL, PIN_MOTOR_RR, PIN_MOTOR_FR, PIN_MOTOR_FL};
 int pwmFrequency = 20000;          // 耀坤电调 20 kHz（上游默认 78000）
 int pwmResolution = 10;
 int pwmStop = 0;
