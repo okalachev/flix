@@ -480,8 +480,12 @@
 	"\n"
 
 // ---- 微辣火龙果 2.0（BOARD_HLG_V2）：覆盖成火龙果的身份 ----
+// 【归属关系】耀坤智联是「替火龙果作者（MildlySpicyDragon/malagis）做固件适配与维护」，
+// 不是火龙果本人 —— 所以火龙果横幅宣传火龙果的品牌与链接，末尾附耀坤的淘宝；
+// 而 S3（耀坤自家产品）的横幅【严禁】出现火龙果的立创开源页 / B站链接。
 // 依据用户 2026-11-05 指定：品牌「微辣火龙果」、项目「2025 星火计划获奖项目
-// ESP32 迷你无人机」、硬件开源页 https://oshwhub.com/malagis/esp32-mini-plane。
+// ESP32 迷你无人机」、硬件开源页 https://oshwhub.com/malagis/esp32-mini-plane；
+// 2026-11-06 追加：淘宝行（耀坤智联）加在「本固件由耀坤智联二次开发」之后。
 // 版权行不能删（GPL 义务）：Oleg 的内核署名与耀坤的二次开发说明都保留。
 #if FLIX_BOARD == BOARD_HLG_V2
 	#undef TXT_BOOT_START
@@ -509,11 +513,13 @@
 			"  Kernel (C) Oleg Kalachev   https://github.com/okalachev/flix\n" \
 			"  Hardware design: MildlySpicyDragon (malagis) on OSHWHub\n" \
 			"  Firmware adapted by YaoKunSmart (organized / Chinese UI / board port)\n" \
+			"  Taobao (YaoKunSmart): https://shop35432590.taobao.com/\n" \
 			"==============================================================\n" \
 			"\n"
 	#else
 		// ---- 中文版（默认）----
-		// 横幅文案由作者 2026-11-06 逐行给定，不要自行改写措辞或增删行。
+		// 横幅前 4 行由作者 2026-11-06 逐行给定，不要自行改写措辞；
+		// 淘宝行是同日追加的耀坤署名行（用户明确指定位置）。
 		#define TXT_BOOT_START   "微辣火龙果 2.0 飞控（基于 Flix 耀坤版）启动中…\n"
 		#define TXT_BOOT_VERSION "固件版本：v1.1（耀坤整理版 · 微辣火龙果 2.0）\n"
 		#define TXT_IDENTITY     "MildlySpicyDragon | 微辣火龙果 | 2025星火计划获奖项目 ESP32迷你无人机 | Flix"
@@ -530,6 +536,7 @@
 			"  内核 (C) Oleg Kalachev   https://github.com/okalachev/flix\n" \
 			"  硬件设计：微辣火龙果（malagis）· 立创开源硬件平台\n" \
 			"  本固件由耀坤智联二次开发（目录整理 / 中文界面 / 硬件适配）\n" \
+			"  淘宝：耀坤智联  https://shop35432590.taobao.com/\n" \
 			"==============================================================\n" \
 			"\n"
 	#endif
