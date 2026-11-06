@@ -115,8 +115,9 @@ flix/                          # ← 仓库根：说明文档 + 转发用 Makefi
 │   ├── flix技术说明书.md       #   ★ 同内容 Markdown 版（GitHub 上可直接在线阅读）
 │   ├── Flix_Technical_Manual_EN.html    #   同上，英文版（图文）
 │   ├── Flix_Technical_Manual_EN.md      #   同上，英文版（Markdown）
-│   ├── 台架实测清单_v1.1.md    #   ★ 接板后照着做（20 个勾选项，全程拆桨）
-│   ├── Bench_Test_Checklist_EN.md       #   同上，英文版
+│   ├── 耀坤S3版台架实测清单_v1.1.md  #   ★ S3 板接板后照着做（全程拆桨）
+│   ├── 火龙果版台架实操清单V1.1.md   #   ★ 微辣火龙果 2.0 板对应清单（烧录地址 / 引脚与 S3 不同，不能混用）
+│   ├── Bench_Test_Checklist_EN.md       #   S3 清单英文版
 │   ├── assembly.md            #   组装说明
 │   ├── usage.md               #   编译 / 调试 / 飞行
 │   ├── firmware.md            #   固件架构总览（强烈推荐先读）

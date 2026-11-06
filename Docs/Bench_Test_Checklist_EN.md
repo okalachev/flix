@@ -5,7 +5,8 @@
 > **Remove the propellers for the entire procedure.** Passing this checklist is the gate for pushing to the
 > `yaokun-organized` branch.
 >
-> 🌐 中文版：[台架实测清单_v1.1.md](台架实测清单_v1.1.md)
+> 🌐 中文版：[耀坤S3版台架实测清单_v1.1.md](耀坤S3版台架实测清单_v1.1.md)
+> 🛩️ MildlySpicyDragon 2.0 board checklist (Chinese): [火龙果版台架实操清单V1.1.md](火龙果版台架实操清单V1.1.md) — flashing addresses, pins and IMU buses differ; **the two checklists are not interchangeable**.
 
 ---
 
