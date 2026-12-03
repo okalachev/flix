@@ -103,7 +103,7 @@ Additional articles:
 |Washer for IMU board mounting|3D printed: [`stl`](docs/assets/washer-m3.stl) [`step`](docs/assets/washer-m3.step)|<img src="docs/img/washer-m3.jpg" width=100>|2|
 |Controller (recommended)|CC2500 transmitter, like BetaFPV LiteRadio CC2500 (RC receiver/Wi-Fi).<br>Two-sticks gamepad (Wi-Fi only) — see [recommended gamepads](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/joystick.html#supported-joysticks).<br>Other⁵|<img src="docs/img/betafpv.jpg" width=100><img src="docs/img/logitech.jpg" width=80>|1|
 |*RC receiver (optional)*|*DF500 or other³*|<img src="docs/img/rx.jpg" width=100>|1|
-|Wires|28 AWG recommended|<img src="docs/img/wire-28awg.jpg" width=100>||
+|Wires|26 AWG recommended|<img src="docs/img/wire.jpg" width=100>||
 |Tape, double-sided tape||||
 
 *¹ — barometer is not used for now.*<br>
