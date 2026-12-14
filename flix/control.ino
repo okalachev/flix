@@ -9,7 +9,7 @@
 #include "filter.h"
 #include "util.h"
 
-const int RAW = 0, ACRO = 1, STAB = 2, AUTO = 3; // flight modes
+const int RAW = 0, ACRO = 1, STAB = 2, AUTO = 3, ALT = 4 /* reserved */, POS = 5 /* reserved */; // flight modes
 int mode;
 bool armed = false;
 
