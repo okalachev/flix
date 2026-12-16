@@ -1,15 +1,15 @@
-FQBN = esp32:esp32:esp32
+FQBN = esp32:esp32:esp32:DebugLevel=error
 PORT = $(strip $(wildcard /dev/serial/by-id/usb-Silicon_Labs_CP21* /dev/serial/by-id/usb-1a86_USB_Single_Serial_* /dev/cu.usbserial-* /dev/cu.usbmodem*))
 VERSION = $(shell git describe --always --dirty)
 FLAGS = -DVERSION=$(VERSION)
 
-esp32 = esp32:esp32:esp32:DebugLevel=error
+esp32 = esp32:esp32:esp32:DebugLevel=error,PartitionScheme=huge_app
 esp32c3 = esp32:esp32:esp32c3:DebugLevel=error,CDCOnBoot=cdc
-esp32s3 = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc
-esp32s3.qspi = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=enabled
-esp32s3.opi = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=opi
-flix2 = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=opi
-axel = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=enabled
+esp32s3 = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PartitionScheme=huge_app
+esp32s3.qspi = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=enabled,PartitionScheme=huge_app
+esp32s3.opi = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=opi,PartitionScheme=huge_app
+flix2 = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=opi,PartitionScheme=huge_app
+axel = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=enabled,PartitionScheme=huge_app
 
 ifdef TARGET
 FQBN = $($(TARGET))
