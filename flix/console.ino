@@ -60,7 +60,7 @@ const char* help =
 "reboot - reboot the drone\n";
 
 void setupConsole() {
-	Serial.begin(115200);
+	Serial.begin(921600);
 #if SOC_USB_SERIAL_JTAG_SUPPORTED
 	Serial.setTxTimeoutMs(1); // never block on usb write
 #endif

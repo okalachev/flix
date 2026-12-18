@@ -33,7 +33,7 @@ erase:
 	arduino-cli burn-bootloader --fqbn $(FQBN) -p "$(PORT)" -P esptool
 
 monitor:
-	arduino-cli monitor -p "$(PORT)" -c baudrate=115200
+	arduino-cli monitor -p "$(PORT)" -c baudrate=921600
 
 core .core:
 	arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json

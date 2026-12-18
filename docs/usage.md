@@ -123,7 +123,7 @@ To access the console using serial port:
 
 1. Connect the ESP32 board to the computer using USB cable.
 2. Open Serial Monitor in Arduino IDE (or use `make monitor` in the command line).
-3. In Arduino IDE, make sure the baudrate is set to 115200.
+3. In Arduino IDE, set the baudrate to 921600.
 
 To access the console using QGroundControl:
 
@@ -392,7 +392,7 @@ To setup ESP-NOW communication:
    * Name: ESP32.
    * Type: Serial.
    * Serial Port: choose the port of the proxy ESP32 board, e. g. `/dev/cu.usbserial-0001`.
-   * Baud Rate: 115200.
+   * Baud Rate: 921600.
 2. Click *Save*, click *Connect*. QGroundControl should connect to the drone using ESP-NOW and begin showing the telemetry.
 3. Connect your USB remote control to the computer and fly the drone!
 
