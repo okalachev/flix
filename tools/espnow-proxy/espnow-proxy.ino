@@ -65,7 +65,7 @@ void setup() {
 	}
 	channel = storage.getInt("channel");
 
-	Serial.begin(115200);
+	Serial.begin(921600);
 	WiFi.mode(WIFI_STA);
 	WiFi.setSleep(false);
 	WiFi.setChannel(channel);
