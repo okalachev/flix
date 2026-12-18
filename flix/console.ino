@@ -212,6 +212,7 @@ void doCommand(String str, bool echo = false) {
 		print("Free PSRAM: %d KB\n", ESP.getFreePsram() / 1024);
 		print("Reset reason: %d\n", esp_reset_reason());
 		print("Version: %s\n", STRINGIFY(VERSION));
+		print("Core version: %s\n", ESP.getCoreVersion());
 		print("Build date: " __DATE__ " " __TIME__ "\n");
 		// Print tasks table
 		print("Num  Task                MinSt  Prio  Core  CPU%%\n");
