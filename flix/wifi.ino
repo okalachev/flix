@@ -24,7 +24,7 @@ IPAddress udpRemoteIP = "255.255.255.255";
 WiFiUDP udp;
 
 ESPNOWSerial espnow(NULL, 0, WIFI_IF_STA);
-ESPNOWSerial espnowBroadcast(ESP_NOW.BROADCAST_ADDR, 0, WIFI_IF_STA); // unencrypted broadcast peer
+ESPNOWSerial espnowBroadcast(NULL, 0, WIFI_IF_STA); // unencrypted broadcast peer
 int espnowChannel = 6;
 
 void setupWiFi() {
@@ -48,6 +48,7 @@ void setupWiFi() {
 		String key = getString(storage, "ESPNOW_PEER_KEY", "");
 		espnow.setKey(key.isEmpty() ? nullptr : (const uint8_t *)key.c_str());
 		espnow.begin();
+		espnowBroadcast.addr(ESP_NOW.BROADCAST_ADDR);
 		espnowBroadcast.begin();
 	}
 

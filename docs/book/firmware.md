@@ -112,7 +112,7 @@ git clone https://github.com/okalachev/flix.git && cd flix
 <img src="img/arduino-ide.png" width="400" alt="Flix firmware open in Arduino IDE">
 
 1. Установите [Arduino IDE](https://www.arduino.cc/en/software) (рекомендуется версия 2).
-2. Установите ESP32 core версии 3.3.10. [Инструкции](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html#installing-using-arduino-ide).
+2. Установите ESP32 core версии 4.0.0. [Инструкции](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html#installing-using-arduino-ide).
 3. Установите требуемые библиотеки через [Library Manager](https://docs.arduino.cc/software/ide-v2/tutorials/ide-v2-installing-a-library):
    * `FlixPeriph` — последняя версия.
    * `MAVLink` — версия 2.0.33.

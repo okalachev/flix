@@ -1,10 +1,10 @@
-FQBN = esp32:esp32:esp32:DebugLevel=error
+FQBN = esp32:esp32:esp32:DebugLevel=error,PartitionScheme=huge_app
 PORT = $(strip $(wildcard /dev/serial/by-id/usb-Silicon_Labs_CP21* /dev/serial/by-id/usb-1a86_USB_Single_Serial_* /dev/cu.usbserial-* /dev/cu.usbmodem*))
 VERSION = $(shell git describe --always --dirty)
 FLAGS = -DVERSION=$(VERSION)
 
 esp32 = esp32:esp32:esp32:DebugLevel=error,PartitionScheme=huge_app
-esp32c3 = esp32:esp32:esp32c3:DebugLevel=error,CDCOnBoot=cdc
+esp32c3 = esp32:esp32:esp32c3:DebugLevel=error,CDCOnBoot=cdc,PartitionScheme=huge_app
 esp32s3 = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PartitionScheme=huge_app
 esp32s3.qspi = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=enabled,PartitionScheme=huge_app
 esp32s3.opi = esp32:esp32:esp32s3:DebugLevel=error,CDCOnBoot=cdc,PSRAM=opi,PartitionScheme=huge_app
@@ -37,7 +37,7 @@ monitor:
 
 core .core:
 	arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
-	arduino-cli core install esp32:esp32@3.3.10 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+	arduino-cli core install esp32:esp32@4.0.0 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
 	touch .core
 
 libs .libs:
