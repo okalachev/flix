@@ -24,6 +24,7 @@ LowPassFilter<Vector> gyroBiasFilter(0);
 int imuModel = 1, imuBus = 0;
 int imuSckPin = 0, imuMisoPin = 0, imuMosiPin = 0, imuCsPin = -1, imuIntPin = -1;
 int imuSdaPin = 0, imuSclPin = 0;
+int cameraMode, cameraResolution, cameraQuality;
 
 // declarations
 void step();
@@ -92,6 +93,8 @@ void printIMUInfo() {};
 void printWiFiInfo() {};
 void configWiFi(bool, const char*, const char*) { print("Skip WiFi config\n"); };
 void setWiFiMode(const String& mode) { print("Skip WiFi mode set\n"); };
+void setupCamera() {};
+void printCameraInfo() { print("Camera info: N/A\n"); };
 
 class IMU {
 public:

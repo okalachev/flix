@@ -30,6 +30,7 @@ void setup() {
 	setupEstimate();
 	setupControl();
 	setupLog();
+	setupCamera();
 	print("Initializing complete\n");
 	printHelp();
 }

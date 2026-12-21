@@ -51,6 +51,7 @@ const char* help =
 "mot - show motor output\n"
 "mfr/mfl/mrr/mrl [<thrust>] - test motor (remove props)\n"
 "led off/fill/blink/rainbow/<number> [<r> <g> <b>] - set LED\n"
+"cam - show camera info\n"
 "log [header] - show log info or header\n"
 "log reset - reset log\n"
 "log expose <name> - expose log value to telemetry\n"
@@ -202,6 +203,8 @@ void doCommand(String str, bool echo = false) {
 		int b = arg[4].length() > 0 ? arg[4].toInt() : 255;
 		if (arg[1] == "off") r = g = b = 0;
 		startEffect(effect, r, g, b);
+	} else if (command == "cam") {
+		printCameraInfo();
 	} else if (command == "sys") {
 #ifdef ESP32
 		print("Chip: %s\n", ESP.getChipModel());

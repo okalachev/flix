@@ -205,6 +205,35 @@
 		{ "name": "LED_COUNT", "type": "Float", "group": "LED", "shortDesc": "Number of LEDs in the strip", "min": 1, "increment": 1, "decimalPlaces": 0 },
 		{ "name": "LED_BRIGHT", "type": "Float", "group": "LED", "shortDesc": "Default LED brightness", "units": "norm" },
 		{ "name": "LED_BRIGHT_ARM", "type": "Float", "group": "LED", "shortDesc": "LED brightness when armed", "units": "norm" },
-		{ "name": "LED_SHOW_MODE", "type": "Bool", "group": "LED", "shortDesc": "Indicate current flight mode with LEDs" }
+		{ "name": "LED_SHOW_MODE", "type": "Bool", "group": "LED", "shortDesc": "Indicate current flight mode with LEDs" },
+
+		{
+			"name": "CAM_MODE",
+			"type": "Float",
+			"group": "Camera",
+			"shortDesc": "Camera mode",
+			"values": [
+				{ "value": -1, "description": "Disabled" },
+				{ "value": 0, "description": "Stream" },
+				{ "value": 1, "description": "Vision" }
+			]
+		},
+		{
+			"name": "CAM_RESOLUTION",
+			"type": "Float",
+			"group": "Camera",
+			"shortDesc": "Camera resolution",
+			"values": [
+				{ "value": 1, "description": "160x120 (QQVGA)" },
+				{ "value": 6, "description": "320x240 (QVGA)" },
+				{ "value": 9, "description": "640x480 (VGA)" },
+				{ "value": 10, "description": "800x600 (SVGA)" },
+				{ "value": 11, "description": "1024x768 (XGA)" },
+				{ "value": 12, "description": "1280x720 (HD)" },
+				{ "value": 13, "description": "1280x1024 (SXGA)" },
+				{ "value": 14, "description": "1600x1200 (UXGA)" }
+			]
+		},
+		{ "name": "CAM_QUALITY", "type": "Float", "group": "Camera", "shortDesc": "Camera JPEG quality", "min": 0, "max": 63, "increment": 1, "decimalPlaces": 0 }
 	]
 }

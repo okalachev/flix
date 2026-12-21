@@ -33,6 +33,7 @@
 
 #include "filter.h"
 #include "vector.h"
+#include "esp_camera.h"
 
 // Declare configuration variables
 extern int imuModel, imuIntPin, imuCsPin, ledType, ledPin, ledCount, standbyEffect;
@@ -45,6 +46,8 @@ extern int rcRxPin, voltagePin;
 extern int wifiMode, wifiLongRange, wifiBroadcast, udpLocalPort, udpRemotePort, espnowChannel;
 extern float rcLossTimeout, descendTime, disarmTilt, voltageScale, voltageLow;
 extern LowPassFilter<float> voltageFilter;
+extern camera_config_t cameraConfig;
+
 extern const int MOT_RL, MOT_RR, MOT_FR, MOT_FL, W_AP, W_STA, W_ESPNOW;
 extern const int FILL, BLINK, RAINBOW, EFFECT_AXEL;
 
@@ -77,6 +80,22 @@ void setupConfig() {
 		motorPins[MOT_RR] = 38;
 		motorPins[MOT_FR] = 41;
 		motorPins[MOT_FL] = 7;
+		cameraConfig.pin_pwdn = -1;
+		cameraConfig.pin_reset = -1;
+		cameraConfig.pin_xclk = 46;
+		cameraConfig.pin_sccb_sda = 8;
+		cameraConfig.pin_sccb_scl = 9;
+		cameraConfig.pin_d7 = 17;
+		cameraConfig.pin_d6 = 6;
+		cameraConfig.pin_d5 = 47;
+		cameraConfig.pin_d4 = 1;
+		cameraConfig.pin_d3 = 42;
+		cameraConfig.pin_d2 = 39;
+		cameraConfig.pin_d1 = 40;
+		cameraConfig.pin_d0 = 2;
+		cameraConfig.pin_vsync = 15;
+		cameraConfig.pin_href = 16;
+		cameraConfig.pin_pclk = 48;
 	#endif
 
 	#ifdef AXEL

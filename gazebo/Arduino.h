@@ -213,6 +213,7 @@ uint32_t ledcChangeFrequency(uint8_t pin, uint32_t freq, uint8_t resolution) { r
 int8_t digitalPinToAnalogChannel(uint8_t pin) { return -1; }
 uint32_t analogReadMilliVolts(uint8_t pin) { return 0; }
 float temperatureRead() { return 0; }
+bool psramInit() { return true; };
 
 unsigned long __micros;
 unsigned long __resetTime = 0;

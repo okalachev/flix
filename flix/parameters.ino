@@ -151,6 +151,10 @@ Parameter parameters[] = {
 	{"LED_BRIGHT", &ledBrightness, setupLED},
 	{"LED_BRIGHT_ARM", &ledBrightnessArmed, setupLED},
 	{"LED_SHOW_MODE", &ledShowMode},
+	// camera
+	{"CAM_MODE", &cameraMode},
+	{"CAM_RESOLUTION", &cameraResolution},
+	{"CAM_QUALITY", &cameraQuality},
 };
 
 void setupParameters() {
