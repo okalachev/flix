@@ -12,7 +12,7 @@ float voltage = NAN;
 LowPassFilter<float> voltageFilter(0.2);
 int voltagePin = -1;
 float voltageScale = 2;
-float voltageLow = 2.8;
+float voltageLow = 2.6;
 
 void setupPower() {
 	REG_CLR_BIT(RTC_CNTL_BROWN_OUT_REG, RTC_CNTL_BROWN_OUT_ENA); // disable reset on low voltage
