@@ -2,6 +2,16 @@
 
 This page contains user-built drones based on the Flix project. Publish your projects into the official Telegram-chat: [@opensourcequadcopterchat](https://t.me/opensourcequadcopterchat) or send materials as a pull request.
 
+**Penoflix**.<br>
+Author: Egor Khaributov, Danil Koleda (Chumylak Camp).<br>
+Description: A drone made from a piece of foam packaging insert, Flix2 board.
+
+<img src="img/user/peno/1.jpg" height=200> <img src="img/user/peno/2.jpg" height=200>
+
+Flight video:
+
+<a href="https://drive.google.com/file/d/1X0_DVefMwMKeVsFXXjz9sxFf0uY7TeXM/view?usp=sharing"><img src="img/user/peno/video.jpg" height=200></a>
+
 ---
 
 Author: [@Vitaly499](https://t.me/Vitaly499).<br>
