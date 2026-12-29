@@ -80,7 +80,7 @@ void calibrateRCChannel(int *channel, uint16_t in[16], uint16_t out[16], const c
 			diff = abs(out[i] - in[i]);
 		}
 	}
-	if (ch >= 0 && diff > 10) { // difference threshold is 10
+	if (ch >= 0 && diff > 50) { // difference threshold is 50
 		*channel = ch;
 		channelZero[ch] = in[ch];
 		channelMax[ch] = out[ch];
