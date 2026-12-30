@@ -61,6 +61,7 @@ const char* help =
 void setupConsole() {
 	Serial.begin(921600);
 #if SOC_USB_SERIAL_JTAG_SUPPORTED
+	Serial.setTxBufferSize(2048);
 	Serial.setTxTimeoutMs(1); // never block on usb write
 #endif
 }
