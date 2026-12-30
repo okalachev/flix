@@ -2,15 +2,55 @@
 
 This page contains user-built drones based on the Flix project. Publish your projects into the official Telegram-chat: [@opensourcequadcopterchat](https://t.me/opensourcequadcopterchat) or send materials as a pull request.
 
-**Penoflix**.<br>
-Author: Egor Khaributov, Danil Koleda (Chumylak Camp).<br>
+---
+
+## Chumlyak educational event, 2026
+
+<p align=center>
+	<a href="https://quadcopter.dev/img/user/chumlyak2026/2.jpg"><img height=200 src="https://quadcopter.dev/img/user/chumlyak2026/2.preview.jpg"></a> <a href="https://quadcopter.dev/img/user/chumlyak2026/1.jpg"><img height=200 src="https://quadcopter.dev/img/user/chumlyak2026/1.preview.jpg"></a>
+</p>
+
+The first educational event to use the experimental [Flix2 board](https://quadcopter.dev/flix2). Participants designed their own quadcopter frames, built their drones with the Flix2 board, and developed projects around them.
+
+The event took place in Chumlyak Educational Center, Kurgan region, Russia, on December, 2026.
+
+### Selected works
+
+#### FPV flight with video streaming
+
+Description: FPV flight using ESP32 and Wi-Fi for video streaming, OV2640 camera module.<br>
+Authors: Bazylnikov Artem, Pantileenko Alexey.<br>
+
+<a href="https://quadcopter.dev/img/user/chumlyak2026/fpv-flix.jpg"><img src="https://quadcopter.dev/img/user/chumlyak2026/fpv-flix.preview.jpg" width=300></a>
+
+FPV flight video:
+
+<a href="https://drive.google.com/file/d/12xW_8DGPzWtCBWGYBeIWCSX5KrpaX17B/view?usp=sharing"><img src="https://quadcopter.dev/img/user/chumlyak2026/fpv.jpg" width=300></a>
+
+#### Coaxial octocopter
+
+Description: coaxial octocopter for lifting more weights.<br>
+Author: Egor Khaributov.<br>
+
+<a href="https://quadcopter.dev/img/user/chumlyak2026/octo1.jpg"><img src="https://quadcopter.dev/img/user/chumlyak2026/octo1.preview.jpg" width=300></a> <a href="https://quadcopter.dev/img/user/chumlyak2026/octo2.jpg"><img src="https://quadcopter.dev/img/user/chumlyak2026/octo2.preview.jpg" width=300></a>
+
+#### Penoflix
+
 Description: A drone made from a piece of foam packaging insert, Flix2 board.
+Authors: Egor Khaributov, Danil Koleda.<br>
 
 <img src="img/user/peno/1.jpg" height=200> <img src="img/user/peno/2.jpg" height=200>
 
 Flight video:
 
 <a href="https://drive.google.com/file/d/1X0_DVefMwMKeVsFXXjz9sxFf0uY7TeXM/view?usp=sharing"><img src="img/user/peno/video.jpg" height=200></a>
+
+#### ESP-NOW adapter module
+
+Description: ESP-NOW adapter module for Radiomaster TX12 transmitter.
+Authors: Matvey Burnatov, Semen Hudyakov.<br>
+
+<a href="https://quadcopter.dev/img/user/chumlyak2026/espnow-adapter.jpg"><img src="https://quadcopter.dev/img/user/chumlyak2026/espnow-adapter.preview.jpg" width=300></a>
 
 ---
 
